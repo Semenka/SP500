@@ -35,8 +35,20 @@ re-registered IDs from 2026-06-11 no longer exist. Always confirm with
 ⚠️ **The cron store can be wiped by OpenClaw upgrades/clobbers** — this happened
 on ~2026-06-08 (4 trading days missed silently; jobs re-registered 2026-06-11
 with the IDs above, timeout raised to 900s for the in-loop model refresh).
+As of 2026-09-21, both command jobs use `timeoutSeconds: 2400` and
+`PYTHONUNBUFFERED=1`. The previous 600-second live limit repeatedly killed
+healthy, progressing refreshes when Yahoo requests slowed to 1-2 minutes per
+40-ticker batch. The 40-minute cap includes model refresh, all 13 market-data
+batches, rendering, publication, and delivery; it is not an expected runtime.
+Preserve these settings when recreating the jobs:
+
+```sh
+openclaw cron edit <id> --timeout-seconds 2400 --command-env PYTHONUNBUFFERED=1
+```
+
 **Heartbeat rule:** you should receive a Telegram digest by ~09:05 ET and
-~15:35 ET every trading day. If one is missing, run
+~15:35 ET on a normal trading day; slow data-provider responses can delay it.
+If one is missing, run
 `openclaw cron list | grep sp500` — if the jobs are gone, re-add them with the
 commands in this file's history (`git log -p scripts/openclaw_agent.md`).
 
