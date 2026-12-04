@@ -1,15 +1,15 @@
 {
   "_comment": "World-class data-driven Buffett-conservative DCF models (v2). Discount from live US yield curve + beta + sector (9% floor); FCF-margin-normalized owner earnings; sector+earnings-driven 3-phase growth; buyback yield from history + announced authorizations; latest earnings in each note. fcf_dcf = 15-yr mid-year per-share DCF; earnings_multiple for banks/airline; netcash for loss-making net-cash names. Edit any input; IV updates next run.",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "research_overlay_as_of": "2026-06-07",
   "methodology_version": "v2.1",
   "macro": {
-    "risk_free_15y_pct": 5.161,
+    "risk_free_15y_pct": 5.12,
     "yield_curve_pct": {
-      "3mo": 4.213000297546387,
-      "5yr": 4.922999858856201,
-      "10yr": 5.075999736785889,
-      "30yr": 5.418000221252441
+      "3mo": 4.206999778747559,
+      "5yr": 4.86899995803833,
+      "10yr": 5.0320000648498535,
+      "30yr": 5.383999824523926
     },
     "equity_risk_premium_pct": 5.0,
     "buffett_discount_floor_pct": 9.0
@@ -20,9 +20,9 @@
       "model_type": "fcf_dcf",
       "currency": "HKD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
-      "fcf_ps0": 1.4031,
+      "fcf_ps0": 1.4044,
       "growth_ps": [
         0.1016,
         0.0801,
@@ -34,7 +34,7 @@
       "inputs": {
         "owner_earnings_basis": "median FCF margin 0.067 x latest rev",
         "owner_earnings_total_reporting": 30.68,
-        "fx_reporting_to_listing": 1.1763,
+        "fx_reporting_to_listing": 1.1774,
         "shares_econ_m": 25721.2,
         "fcf_growth_y1_5": 0.08,
         "curated_growth": 0.08,
@@ -45,11 +45,11 @@
           "applied": false
         },
         "buyback_yield": 0.02,
-        "beta": 0.662,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk1.5"
+        "beta": 0.655,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk1.5"
       },
-      "iv_per_share": 36.65,
+      "iv_per_share": 36.69,
       "sheet_iv_per_share": 40.46,
       "note": "Q1'26: rev -10.9% (memory-chip cost shock), adj profit -43%; EV deliveries 80.9k (+6.6%) but EV segment still -RMB3.1B op loss. NEW: HK$20B buyback (reverses old 'no buyback'); no div. EV growth vs near-term margin fragility."
     },
@@ -58,12 +58,12 @@
       "model_type": "earnings_multiple",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "low",
       "normalized_eps": 1.0,
       "target_pe": 7.0,
       "net_cash_ps": 0.0,
-      "discount_rate_ref": 0.139,
+      "discount_rate_ref": 0.1373,
       "iv_per_share": 7.0,
       "sheet_iv_per_share": null,
       "note": "Q1'26: record rev +10.8% but adj loss $(0.40); FY26 adj EPS guide $(0.40)-$1.10 (mid ~$0.35). NO buyback til ~2027 (debt $34.7B, hitting <$35B a year early); >$4B fuel headwind from high oil. Normalized mid-cycle EPS x7 (cyclical, leveraged); equity is partly a deleveraging option."
@@ -73,9 +73,9 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
-      "fcf_ps0": 7.319,
+      "fcf_ps0": 7.3238,
       "growth_ps": [
         0.0706,
         0.0584,
@@ -87,7 +87,7 @@
       "inputs": {
         "owner_earnings_basis": "median FCF margin 0.118 x latest rev",
         "owner_earnings_total_reporting": 121.22,
-        "fx_reporting_to_listing": 0.1502,
+        "fx_reporting_to_listing": 0.1503,
         "shares_econ_m": 2487.7,
         "fcf_growth_y1_5": 0.06,
         "curated_growth": 0.06,
@@ -98,11 +98,11 @@
           "applied": false
         },
         "buyback_yield": 0.01,
-        "beta": 0.401,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk1.5"
+        "beta": 0.431,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk1.5"
       },
-      "iv_per_share": 206.13,
+      "iv_per_share": 206.22,
       "sheet_iv_per_share": null,
       "note": "Mar-qtr FY26: rev +21%, Cloud +38%, but profit ~wiped by AI/commerce investment; $19.1B buyback remaining (pace slowed ~$1B/yr); $1.05/ADS div. Margins haircut."
     },
@@ -111,9 +111,9 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
-      "fcf_ps0": 6.8765,
+      "fcf_ps0": 6.8811,
       "growth_ps": [
         0.0403,
         0.0342,
@@ -125,7 +125,7 @@
       "inputs": {
         "owner_earnings_basis": "median FCF margin 0.121 x latest rev",
         "owner_earnings_total_reporting": 15.57,
-        "fx_reporting_to_listing": 0.1502,
+        "fx_reporting_to_listing": 0.1503,
         "shares_econ_m": 340.0,
         "fcf_growth_y1_5": 0.03,
         "curated_growth": 0.03,
@@ -136,11 +136,11 @@
           "applied": false
         },
         "buyback_yield": 0.01,
-        "beta": 0.581,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk1.5"
+        "beta": 0.625,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk1.5"
       },
-      "iv_per_share": 310.93,
+      "iv_per_share": 311.0,
       "sheet_iv_per_share": null,
       "note": "Q1'26: core +2%, AI +49% (52% of core) but net income -55%; ~$40B cash, $5B buyback (light pace). Value rests on cash + AI optionality, ad in structural decline."
     },
@@ -149,15 +149,15 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "low",
       "fcf_ps0": 1.3422,
       "growth_ps": [
-        0.0976,
-        0.0773,
-        0.057
+        0.097,
+        0.0769,
+        0.0568
       ],
-      "discount_rate": 0.1216,
+      "discount_rate": 0.1212,
       "terminal_growth": 0.03,
       "net_debt_ps": -6.559,
       "inputs": {
@@ -165,20 +165,21 @@
         "owner_earnings_total_reporting": 0.34,
         "fx_reporting_to_listing": 1.0,
         "shares_econ_m": 256.6,
-        "fcf_growth_y1_5": 0.12,
+        "fcf_growth_y1_5": 0.1194,
         "curated_growth": 0.12,
         "analyst_guard": {
-          "rev_fwd": 0.165,
-          "earn_fwd": 0.1192,
-          "signal_capped": 0.1237,
-          "applied": false
+          "rev_fwd": 0.1583,
+          "earn_fwd": 0.0544,
+          "signal_capped": 0.1187,
+          "applied": true,
+          "curated_g": 0.12
         },
         "buyback_yield": -0.02,
         "beta": null,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk2.0"
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk2.0"
       },
-      "iv_per_share": 31.98,
+      "iv_per_share": 32.0,
       "sheet_iv_per_share": null,
       "note": "Q1'26: rev +20% to $694M, USDC circulation $77B (+28%), but NET INCOME -15% (Coinbase rev-share + falling reserve yield) and shares +178% YoY (post-IPO dilution). Earnings hostage to short rates. Speculative."
     },
@@ -187,7 +188,7 @@
       "model_type": "netcash",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "low",
       "iv_per_share": 6.0,
       "note": "Q1'26: rev -13% (secular decline) but swung to small profit on cost cuts. A net-net (cash > market cap) but yfinance's cash figure is unreliable for this micro-cap; IV manually set to a conservative ~$6/ADS net-cash floor (heavy haircut for China trapped-cash + episodic special dividends as the only return mechanism). Low confidence."
@@ -197,7 +198,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
       "fcf_ps0": 16.2995,
       "growth_ps": [
@@ -205,7 +206,7 @@
         0.0609,
         0.0455
       ],
-      "discount_rate": 0.1,
+      "discount_rate": 0.0969,
       "terminal_growth": 0.025,
       "net_debt_ps": 148.7348,
       "inputs": {
@@ -222,11 +223,11 @@
           "applied": false
         },
         "buyback_yield": 0.03,
-        "beta": 0.967,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.0"
+        "beta": 0.914,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.0"
       },
-      "iv_per_share": 190.91,
+      "iv_per_share": 206.64,
       "sheet_iv_per_share": 363.68,
       "note": "Q1'26: rev +3.5%, US SSS +0.9% (slowing), EPS -4.6% miss; NEW $1B buyback ($1.29B remaining ~7% cap), 2.5% div. NOTE: Berkshire FULLY EXITED DPZ in Q1'26."
     },
@@ -235,7 +236,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "fcf_ps0": 6.882,
       "growth_ps": [
@@ -243,7 +244,7 @@
         0.0888,
         0.0615
       ],
-      "discount_rate": 0.1129,
+      "discount_rate": 0.1111,
       "terminal_growth": 0.025,
       "net_debt_ps": -9.3352,
       "inputs": {
@@ -260,11 +261,11 @@
           "applied": false
         },
         "buyback_yield": 0.024,
-        "beta": 1.226,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.0"
+        "beta": 1.197,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.0"
       },
-      "iv_per_share": 169.99,
+      "iv_per_share": 173.89,
       "sheet_iv_per_share": null,
       "note": "Q1'26: rev +22%, Cloud +63%, EPS +82%; 2026 capex $180-190B pressures FCF; ~$70B annual buyback, shares -13% since 2019."
     },
@@ -273,7 +274,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "fcf_ps0": 6.7255,
       "growth_ps": [
@@ -281,7 +282,7 @@
         0.0558,
         0.0404
       ],
-      "discount_rate": 0.1207,
+      "discount_rate": 0.1203,
       "terminal_growth": 0.02,
       "net_debt_ps": 20.6715,
       "inputs": {
@@ -300,10 +301,10 @@
         },
         "buyback_yield": 0.04,
         "beta": 1.381,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.0"
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.0"
       },
-      "iv_per_share": 80.67,
+      "iv_per_share": 81.1,
       "sheet_iv_per_share": 143.21,
       "note": "Q1 FY26: rev -13%, EPS -53% (mgmt calls it the margin BOTTOM); +$5B buyback authorized (~23% of shares retired over program), 1.6% div. Cyclical trough; owner-earnings overridden to a conservative cycle-avg ~$1.6B (mechanical margin includes the 2023-24 housing boom and overstates trough-normal)."
     },
@@ -312,22 +313,22 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
-      "fcf_ps0": 3.9846,
+      "fcf_ps0": 3.985,
       "growth_ps": [
         0.1672,
         0.1261,
         0.0849
       ],
-      "discount_rate": 0.1316,
+      "discount_rate": 0.1312,
       "terminal_growth": 0.03,
-      "net_debt_ps": -2.4673,
+      "net_debt_ps": -2.4675,
       "inputs": {
         "owner_earnings_basis": "median FCF margin 0.446 x latest rev",
         "owner_earnings_total_reporting": 96.23,
         "fx_reporting_to_listing": 1.0,
-        "shares_econ_m": 24149.4,
+        "shares_econ_m": 24147.0,
         "fcf_growth_y1_5": 0.15,
         "curated_growth": 0.15,
         "analyst_guard": {
@@ -337,11 +338,11 @@
           "applied": false
         },
         "buyback_yield": 0.015,
-        "beta": 2.247,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.0"
+        "beta": 2.318,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.0"
       },
-      "iv_per_share": 111.11,
+      "iv_per_share": 111.66,
       "sheet_iv_per_share": 166.42,
       "note": "Q1 FY27 (May'26): rev +85% to $81.6B, DC +92%; $118B buyback authorized, div raised. Hypergrowth capped hard for Buffett conservatism; priced for perfection."
     },
@@ -350,7 +351,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "fcf_ps0": 5.6214,
       "growth_ps": [
@@ -370,14 +371,14 @@
         "curated_growth": 0.02,
         "analyst_guard": {
           "rev_fwd": 0.106,
-          "earn_fwd": -0.2861,
+          "earn_fwd": -0.2716,
           "signal_capped": 0.0795,
           "applied": false
         },
         "buyback_yield": 0.0,
-        "beta": 0.149,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.5"
+        "beta": 0.201,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.5"
       },
       "iv_per_share": 58.65,
       "sheet_iv_per_share": null,
@@ -388,7 +389,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
       "fcf_ps0": 13.6461,
       "growth_ps": [
@@ -396,7 +397,7 @@
         0.0588,
         0.0443
       ],
-      "discount_rate": 0.0987,
+      "discount_rate": 0.0964,
       "terminal_growth": 0.025,
       "net_debt_ps": 39.4403,
       "inputs": {
@@ -414,11 +415,11 @@
           "curated_g": 0.05
         },
         "buyback_yield": 0.03,
-        "beta": 0.941,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.0"
+        "beta": 0.905,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.0"
       },
-      "iv_per_share": 243.92,
+      "iv_per_share": 253.67,
       "sheet_iv_per_share": 266.54,
       "note": "Q1'26: rev +6%, EPS +2% beat, FY26 EPS $10.87-11.17; buyback raised to $600M (~8% cap), 2.8% div raised. CEO transition; Berkshire EXITED. Gradual discretionary recovery."
     },
@@ -427,12 +428,12 @@
       "model_type": "earnings_multiple",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "normalized_eps": 9.3,
       "target_pe": 9.0,
       "net_cash_ps": 0.0,
-      "discount_rate_ref": 0.1214,
+      "discount_rate_ref": 0.1218,
       "iv_per_share": 83.7,
       "sheet_iv_per_share": null,
       "note": "Q1'26: EPS $2.27 (+20%, buyback-driven) beat, FY26 EPS guide $9.10-9.50; NEW $6.5B buyback (~25% of cap!) + 13% div hike; NCO improving to 5.42%. Cyclical consumer credit -> EPS x9 (banks: FCF N/A)."
@@ -442,7 +443,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
       "fcf_ps0": 7.7654,
       "growth_ps": [
@@ -462,14 +463,14 @@
         "curated_growth": 0.03,
         "analyst_guard": {
           "rev_fwd": 0.0861,
-          "earn_fwd": -0.0735,
+          "earn_fwd": -0.0584,
           "signal_capped": 0.0646,
           "applied": false
         },
         "buyback_yield": 0.035,
-        "beta": 0.04,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.5"
+        "beta": 0.069,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.5"
       },
       "iv_per_share": 115.95,
       "sheet_iv_per_share": 113.06,
@@ -480,7 +481,7 @@
       "model_type": "fcf_dcf",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "fcf_ps0": 30.1786,
       "growth_ps": [
@@ -505,9 +506,9 @@
           "applied": false
         },
         "buyback_yield": 0.01,
-        "beta": 0.52,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk0.0"
+        "beta": 0.557,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk0.0"
       },
       "iv_per_share": 650.64,
       "sheet_iv_per_share": 621.36,
@@ -518,12 +519,12 @@
       "model_type": "earnings_multiple",
       "currency": "USD",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "normalized_eps": 4.5,
       "target_pe": 11.0,
       "net_cash_ps": 0.0,
-      "discount_rate_ref": 0.1029,
+      "discount_rate_ref": 0.1021,
       "iv_per_share": 49.5,
       "sheet_iv_per_share": null,
       "note": "Q1'26: EPS $1.18 (+14.6%) beat, FY26 rev +4-6%, NIM recovery to ~3% by 2027; buyback doubled to $200M/qtr, 70-75% payout target, ~4% div. Quality super-regional -> EPS x11 (banks: FCF N/A)."
@@ -533,7 +534,7 @@
       "model_type": "none",
       "currency": "USD",
       "source": "n/a",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "n/a",
       "note": "S&P 500 ETF \u2014 price ~ NAV; no single-name DCF."
     },
@@ -542,7 +543,7 @@
       "model_type": "fcf_dcf",
       "currency": "GBp",
       "source": "created v2 (data-driven, Buffett-conservative)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "med",
       "fcf_ps0": 51.932,
       "growth_ps": [
@@ -550,7 +551,7 @@
         0.0813,
         0.0572
       ],
-      "discount_rate": 0.1463,
+      "discount_rate": 0.1434,
       "terminal_growth": 0.025,
       "net_debt_ps": -279.6212,
       "inputs": {
@@ -561,17 +562,17 @@
         "fcf_growth_y1_5": 0.1,
         "curated_growth": 0.1,
         "analyst_guard": {
-          "rev_fwd": 0.1865,
-          "earn_fwd": 0.1588,
-          "signal_capped": 0.1399,
+          "rev_fwd": 0.1875,
+          "earn_fwd": 0.1611,
+          "signal_capped": 0.1406,
           "applied": false
         },
         "buyback_yield": 0.005,
-        "beta": 1.594,
-        "risk_free_15y_pct": 5.161,
-        "discount_components": "max(rf5.161+beta*ERP5.0, floor9.0) + risk1.5"
+        "beta": 1.543,
+        "risk_free_15y_pct": 5.12,
+        "discount_components": "max(rf5.12+beta*ERP5.0, floor9.0) + risk1.5"
       },
-      "iv_per_share": 1056.76,
+      "iv_per_share": 1078.61,
       "sheet_iv_per_share": null,
       "note": "FY26: underlying income \u00a31.6B +18%, cross-border volume \u00a3182B; active buyback. OCF is float-inflated so owner-earnings = net income. +1.5% discount for float-income rate-cut sensitivity. Price in pence."
     }
