@@ -185,12 +185,12 @@
     "margin_of_safety": "Buffett's bargain margin \u2014 buy at a discount to fair value. 25% base; the geopolitical overlay adds more in stressed regimes."
   },
   "macro_curve": {
-    "risk_free_15y_pct": 5.041,
+    "risk_free_15y_pct": 5.022,
     "yield_curve_pct": {
-      "3mo": 4.25,
-      "5yr": 4.802999973297119,
-      "10yr": 4.949000358581543,
-      "30yr": 5.315999984741211
+      "3mo": 4.240000247955322,
+      "5yr": 4.775000095367432,
+      "10yr": 4.928999900817871,
+      "30yr": 5.302999973297119
     },
     "equity_risk_premium_pct": 5.0,
     "buffett_discount_floor_pct": 9.0
